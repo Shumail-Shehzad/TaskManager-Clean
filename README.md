@@ -9,7 +9,16 @@ A native iOS task manager created with Swift, UIKit, Storyboards and MVC.
 - UIKit interface with Auto Layout.
 
 ## Run locally
-Open TaskManager.xcodeproj in Xcode, select an iOS simulator and run the TaskManager scheme. The recovered project was built and launched successfully on Xcode 27.3 / iOS 27.3.
+
+```bash
+git clone https://github.com/Shumail-Shehzad/TaskManager-Clean.git
+cd TaskManager-Clean
+open TaskManager.xcodeproj
+```
+
+Select the TaskManager scheme and an iPhone simulator in Xcode, then press Run.
+
+Try creating, editing and completing a task, then use search and the pending/completed filters. Restart the app to check that tasks persist. The recovered project was built and launched successfully during local verification.
 
 ## Screenshots
 | Main tasks | Add task | Completed | Search |
